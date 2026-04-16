@@ -1,0 +1,384 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #006eff;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+}
+.nav-logo:hover{
+  
+    color: rgb(255, 0, 0) !important;
+    transition: 0.5s;
+    transform: scale(1.1);
+}
+.nav-logo h2 {
+    color: #ff9900;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.nav-location,
+.nav-account,
+.nav-orders {
+    cursor: pointer;
+}
+
+.small-text {
+    font-size: 12px;
+}
+
+.bold-text {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-search {
+    display: flex;
+    width: 40%;
+}
+
+.nav-search select {
+    padding: 8px;
+    border: none;
+}
+
+.nav-search input {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    outline: none;
+}
+
+.nav-search button {
+    background-color: #febd69;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.nav-cart {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+.second-navbar {
+    background-color: #232f3e;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 8px 20px;
+}
+
+.menu-all {
+    font-weight: bold;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.menu-links a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 14px;
+}
+
+.menu-links a:hover,
+.menu-all:hover {
+    border: 1px solid white;
+    padding: 5px;
+}
+
+
+
+
+
+
+.backpic{
+    background-image: url(./img/background\ pic.jpg)  ;
+    height: 700px;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    
+}
+
+
+.dikkmain1{
+    background-color: white;
+    height: 400px;
+    width: 320px;
+    
+   border: 1px solid rgb(255, 0, 0);
+   margin-top: 280px;
+   border-radius: 10px;
+}
+
+.get:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+    color: red;
+}
+.get{
+    padding-left: 29px;
+    padding-top: 30px;
+    
+}
+
+.dik:hover{
+    transform: scale(1.1);
+    transition: 1.8s;
+    
+}
+.dik{
+    width: 270px;
+    height: 280px;
+    margin-left: 25px;
+   margin-top: 10px;
+    border-radius: 10px;
+}
+
+.sho:hover{
+    color: #0000d2;
+}
+
+.sho{
+    padding-left: 25px;
+    padding-top: 15px;
+    color: rgb(0, 0, 0);
+}
+
+
+
+/* llllllllllllllllllllllllllllllllllllllllllllllllllllllllllll
+ */
+
+
+
+
+
+
+
+
+
+.dikkmain2{
+    background-color: white;
+    height: 400px;
+    width: 320px;
+   padding-top: 20px;
+   border: 1px solid rgb(255, 0, 0);
+   margin-top: 280px;
+   justify-content: space-around;
+    border-radius: 10px;
+}
+
+.shop{
+    padding-left: 25px;
+}
+
+.create{
+    margin-left: 20px;
+    width: 130px;
+    height: 120px;
+    margin-top: 20px;
+    
+}
+
+
+
+
+
+
+.create1{
+     margin-left: 20px;
+    width: 130px;
+    height: 120px;
+    margin-top: 20px;
+}
+
+
+
+
+.create2{
+
+    margin-left: 20px;
+    width: 130px;
+    height: 120px;
+    margin-top: 20px;
+}
+
+.create3{
+
+      margin-left: 20px;
+    width: 130px;
+    height: 120px;
+    margin-top: 20px;
+}
+
+.diss:hover{
+   
+    color: #1e00ff;
+}
+.diss{
+    padding-left: 20px;
+    padding-top: 20px;
+    color: rgb(0, 0, 0);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.dikkmain3{
+    background-color: white;
+    height: 400px;
+    width: 320px;
+   
+   border: 1px solid rgb(255, 0, 0);
+   margin-top: 280px;
+    border-radius: 10px;
+}
+
+.fashion{
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.jean{
+    
+      margin-left: 20px;
+    width: 130px;
+    height: 120px;
+    margin-top: 20px;
+}
+
+.top{
+       margin-left: 20px;
+    width: 130px;
+    height: 120px;
+    margin-top: 20px;
+}
+
+.Dresses{
+        margin-left: 20px;
+    width: 130px;
+    height: 120px;
+    margin-top: 20px;
+}
+
+.shoes{
+        margin-left: 20px;
+    width: 130px;
+    height: 120px;
+    margin-top: 20px;
+}
+
+.see:hover{
+   
+    color: #1e00ff;
+}
+
+.see{
+     padding-left: 20px;
+    padding-top: 20px;
+    color: rgb(0, 0, 0);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.dikkmain4{
+    background-color: white;
+    height: 400px;
+    width: 320px;
+   
+   border: 1px solid rgb(255, 0, 0);
+   margin-top: 280px;
+    border-radius: 10px;
+}
+
+.new{
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.kitc{
+         margin-left: 20px;
+    width: 130px;
+    height: 120px;
+    margin-top: 20px;
+}
+
+.homee{
+
+       margin-left: 20px;
+    width: 130px;
+    height: 120px;
+    margin-top: 20px;
+}
+
+.deccc{
+ 
+      margin-left: 20px;
+    width: 130px;
+    height: 120px;
+    margin-top: 20px;
+}
+
+
+.beddd{
+
+      margin-left: 20px;
+    width: 130px;
+    height: 120px;
+    margin-top: 20px;
+    
+}
+
+.the:hover{
+   
+    color: #1e00ff;
+}
+
+.the{
+       padding-left: 20px;
+    padding-top: 20px;
+    color: rgb(0, 0, 0);
+}
